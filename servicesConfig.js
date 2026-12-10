@@ -168,6 +168,9 @@ export const services = [
       { image: "/varanasi-fun-city-wedding-entrance.webp", alt: "Decorated wedding entrance walkway at Varanasi Fun City" },
       { image: "/varanasi-fun-city-wedding-event.webp", alt: "Wedding reception in progress at Varanasi Fun City" },
       { image: "/varanasi-fun-city-ac-room.webp", alt: "AC Deluxe Room for wedding guest stays at Varanasi Fun City" },
+      { image: "/venue/lawn-canopy-lights.webp", alt: "Lawn canopy lit with fairy lights at Varanasi Fun City" },
+      { image: "/venue/floral-arch-walkway.webp", alt: "Floral arch walkway in the banquet hall at Varanasi Fun City" },
+      { image: "/venue/banquet-hall-stage.webp", alt: "Banquet hall stage and guest seating at Varanasi Fun City" },
     ],
   },
   {
@@ -289,7 +292,7 @@ export const services = [
       },
     ],
     related: ["wedding-lawn-varanasi", "reception-venue-varanasi", "event-venue-varanasi"],
-    hero: { image: "/ai-engagement-venue.webp", alt: "Illustration of a decorated engagement ceremony stage with floral arch" },
+    hero: { image: "/venue/floral-arch-walkway.webp", alt: "Floral arch walkway leading to the stage in the banquet hall at Varanasi Fun City" },
   },
 
   // ---------------- EVENTS ----------------
@@ -354,7 +357,7 @@ export const services = [
       },
     ],
     related: ["corporate-events-varanasi", "party-venue-varanasi", "wedding-lawn-varanasi"],
-    hero: { image: "/ai-event-venue.webp", alt: "Illustration of an event hall set up with round tables for a family function" },
+    hero: { image: "/venue/banquet-hall-stage.webp", alt: "Banquet hall stage and guest seating at Varanasi Fun City" },
   },
   {
     slug: "corporate-events-varanasi",
@@ -420,7 +423,7 @@ export const services = [
       },
     ],
     related: ["event-venue-varanasi", "water-park-varanasi", "party-venue-varanasi"],
-    hero: { image: "/ai-corporate-seminar.webp", alt: "Illustration of a seminar hall with theatre-style seating" },
+    hero: { image: "/venue/banquet-hall-seating.webp", alt: "Rows of seating facing the stage in the banquet hall at Varanasi Fun City" },
   },
 
   // ---------------- PARTIES ----------------
@@ -485,7 +488,7 @@ export const services = [
       },
     ],
     related: ["birthday-party-varanasi", "kitty-party-varanasi", "event-venue-varanasi"],
-    hero: { image: "/ai-party-venue.webp", alt: "Illustration of a festive party setup with balloons and lights" },
+    hero: { image: "/venue/lawn-canopy-lights.webp", alt: "Lawn canopy lit with fairy lights for an evening function at Varanasi Fun City" },
   },
   {
     slug: "birthday-party-varanasi",
@@ -538,7 +541,7 @@ export const services = [
       },
     ],
     related: ["party-venue-varanasi", "pool-party-varanasi", "kitty-party-varanasi"],
-    hero: { image: "/ai-birthday-party.webp", alt: "Illustration of a birthday party setup with balloon arch and cake table" },
+    hero: { image: "/venue/banquet-hall-celebration.webp", alt: "Guests at a function in the banquet hall at Varanasi Fun City" },
   },
   {
     slug: "kitty-party-varanasi",
@@ -591,7 +594,7 @@ export const services = [
       },
     ],
     related: ["party-venue-varanasi", "birthday-party-varanasi", "event-venue-varanasi"],
-    hero: { image: "/ai-kitty-party.webp", alt: "Illustration of a daytime kitty party setup with floral centrepieces" },
+    hero: { image: "/venue/dining-hall-buffet.webp", alt: "Dining hall with buffet counters at Varanasi Fun City" },
   },
   {
     slug: "pool-party-varanasi",

@@ -104,3 +104,12 @@
 .moreLink a:hover {
   text-decoration: underline;
 }
+
+.venueVideo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  background: #000;
+}

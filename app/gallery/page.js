@@ -54,6 +54,30 @@ const photoCategories = [
       "/varanasi-fun-city-ac-room.webp",
     ],
   },
+  {
+    id: "banquet-lawn",
+    label: "Banquet Hall, Lawn & Dining",
+    images: [
+      "/venue/banquet-hall-stage.webp",
+      "/venue/banquet-hall-seating.webp",
+      "/venue/banquet-hall-wide.webp",
+      "/venue/banquet-hall-celebration.webp",
+      "/venue/floral-arch-walkway.webp",
+      "/venue/lawn-canopy-lights.webp",
+      "/venue/lawn-buffet-counters.webp",
+      "/venue/dining-hall-buffet.webp",
+      "/venue/entrance-corridor.webp",
+    ],
+  },
+];
+
+// Walkthrough videos shot at the venue (compressed copies in /public/venue).
+const venueVideos = [
+  { src: "/venue/video-floral-arch.mp4", poster: "/venue/video-floral-arch-poster.webp", label: "Floral arch walkway to the stage" },
+  { src: "/venue/video-banquet-hall.mp4", poster: "/venue/video-banquet-hall-poster.webp", label: "Banquet hall walkthrough" },
+  { src: "/venue/video-banquet-function.mp4", poster: "/venue/video-banquet-function-poster.webp", label: "Banquet hall during a function" },
+  { src: "/venue/video-lawn-night.mp4", poster: "/venue/video-lawn-night-poster.webp", label: "Lawn canopy at night" },
+  { src: "/venue/video-entrance.mp4", poster: "/venue/video-entrance-poster.webp", label: "Decorated entrance corridor" },
 ];
 
 // Real photos for these specific event types haven't been supplied yet —
@@ -78,7 +102,7 @@ export default function GalleryPage() {
               <span className="eyebrow">Gallery</span>
               <h1 className="section-title">Photo Gallery</h1>
               <p className="section-sub">
-                A look at the wave pool, slides, rain dance, kids&apos; zone, wedding lawn and banquet halls at Varanasi Fun City.
+                A look at the wave pool, slides, rain dance, kids&apos; zone, wedding lawn, banquet halls and dining hall at Varanasi Fun City.
               </p>
             </div>
 
@@ -93,6 +117,18 @@ export default function GalleryPage() {
                 </div>
               </div>
             ))}
+
+            <div className={styles.category}>
+              <h2 className={styles.categoryTitle}>Venue Videos</h2>
+              <div className={styles.grid}>
+                {venueVideos.map((v) => (
+                  <figure key={v.src} className={styles.gfig}>
+                    <VideoTile poster={v.poster} src={v.src} photoClass={styles.venueVideo} playClass={styles.play} />
+                    <figcaption className={styles.credit}>{v.label}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </div>
 
             {googleMedia.items.some((m) => !m.video) && (
               <div className={styles.category}>
